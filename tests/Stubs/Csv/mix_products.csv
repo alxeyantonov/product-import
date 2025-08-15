@@ -1,0 +1,5 @@
+Product CodeProduct Name,Product Description,Stock,Cost in GBP,Discontinued
+P0002,Name,Description,string_error,string_error,yes
+CODE1, Name1 ,Description1,11,50.12,yes
+CODE2, Name2 ,Description2,9,12.12,yes
+CODE3, Name3 ,Description3,1100,200.50,
